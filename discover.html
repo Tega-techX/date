@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Discover - TrueLove Match</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff4f6;
+    }
+    header {
+      background: #ff4f70;
+      padding: 20px;
+      text-align: center;
+      color: #fff;
+      font-size: 30px;
+      font-weight: bold;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #ffe6ec;
+      padding: 12px;
+    }
+    nav a {
+      text-decoration: none;
+      font-size: 18px;
+      color: #ff4f70;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .discover-container {
+      max-width: 800px;
+      margin: 40px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .profile-card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .profile-card h3 {
+      color: #ff4f70;
+      margin-bottom: 10px;
+    }
+    .profile-card button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      background: #ff4f70;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .profile-card button:hover {
+      background: #e63d5f;
+    }
+  </style>
+</head>
+<body>
+
+<header>TrueLove Match</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="discover.html">Discover</a>
+  <a href="profile.html">Profile</a>
+  <a href="login.html">Login</a>
+</nav>
+
+<div class="discover-container" id="discover-area">
+  <!-- Profiles will be displayed here -->
+</div>
+
+<script>
+  const people = [
+    { name: 'Sarah', age: 22, bio: 'Love traveling & music.' },
+    { name: 'Mark', age: 25, bio: 'Tech lover & gamer.' },
+    { name: 'Jane', age: 20, bio: 'Fashion & style queen.' },
+    { name: 'Leo', age: 27, bio: 'Gym, food & Netflix.' }
+  ];
+
+  const matches = [];
+
+  function loadDiscover() {
+    const area = document.getElementById('discover-area');
+    area.innerHTML = '';
+
+    people.forEach((p, index) => {
+      area.innerHTML += `
+        <div class="profile-card">
+          <h3>${p.name}, ${p.age}</h3>
+          <p>${p.bio}</p>
+          <button onclick="likePerson(${index})">Like ❤️</button>
+        </div>
+      `;
+    });
+  }
+
+  function likePerson(index) {
+    matches.push(people[index]);
+    alert(`You liked ${people[index].name}!`);
+    console.log('Matches:', matches);
+  }
+
+  loadDiscover();
+</script>
+
+</body>
+</html>
