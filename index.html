@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dating Website - Home</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff4f6;
+    }
+    header {
+      background: #ff4f70;
+      padding: 20px;
+      text-align: center;
+      color: white;
+      font-size: 30px;
+      font-weight: bold;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #ffe6ec;
+      padding: 12px;
+    }
+    nav a {
+      text-decoration: none;
+      font-size: 18px;
+      color: #ff4f70;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(rgba(255,79,112,0.7), rgba(255,79,112,0.7)), url('https://images.unsplash.com/photo-1517841905240-472988babdf9') center/cover;
+      color: white;
+    }
+    .hero h1 {
+      font-size: 45px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 20px;
+    }
+    .hero button {
+      margin-top: 20px;
+      padding: 15px 30px;
+      font-size: 20px;
+      background: white;
+      border: none;
+      border-radius: 8px;
+      color: #ff4f70;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .hero button:hover {
+      background: #ffe6ec;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .feature-box {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .feature-box h3 {
+      color: #ff4f70;
+      margin-bottom: 10px;
+    }
+
+    .feature-box:hover {
+      transition: transform 41.3s;
+        transform: scale(5.05);
+
+ 
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      background: #ffe6ec;
+      color: #ff4f70;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>TrueLove Match</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="about.html">About</a>
+  <a href="profile.html">Profile</a>
+  <a href="login.html">Login</a>
+  <a href="disover.html">Discover</a>
+</nav>
+
+<section class="hero">
+  <h1>Find Your Perfect Match</h1>
+  <p>Meet new people, connect, chat, and build real relationships.</p>
+  <button onclick="window.location.href='signup.html'">signup</button>
+</section>
+
+<section class="features">
+  <div class="feature-box">
+    <h3>💘 Smart Matching</h3>
+    <p>We help you find people who match your vibe.</p>
+  </div>
+  <div class="feature-box">
+    <h3>🔐 Safe & Secure</h3>
+    <p>Your privacy is protected. No worries.</p>
+  </div>
+  <div class="feature-box">
+    <h3>💬 Real-Time Chat</h3>
+    <p>Start conversations instantly with your matches.</p>
+  </div>
+</section>
+
+<footer>
+  © 2025 TrueLove Match — All Rights Reserved
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile - TrueLove Match</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff4f6;
+    }
+    header {
+      background: #ff4f70;
+      padding: 20px;
+      text-align: center;
+      color: #fff;
+      font-size: 30px;
+      font-weight: bold;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #ffe6ec;
+      padding: 12px;
+    }
+    nav a {
+      text-decoration: none;
+      font-size: 18px;
+      color: #ff4f70;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .profile-container {
+      max-width: 500px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .profile-container h2 {
+      text-align: center;
+      color: #ff4f70;
+      margin-bottom: 20px;
+    }
+    .profile-container input, .profile-container textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+    .profile-container button {
+      width: 100%;
+      padding: 14px;
+      margin-top: 20px;
+      border: none;
+      border-radius: 8px;
+      background: #ff4f70;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .profile-container button:hover {
+      background: #e63d5f;
+    }
+  </style>
+</head>
+<body>
+
+<header>TrueLove Match</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="discover.html">Discover</a>
+  <a href="profile.html">Profile</a>
+  <a href="login.html">Login</a>
+</nav>
+
+<div class="profile-container">
+  <h2>My Profile</h2>
+  <input type="text" id="name" placeholder="Your Name" />
+  <input type="number" id="age" placeholder="Age" />
+  <textarea id="bio" placeholder="Short Bio"></textarea>
+  <button onclick="saveProfile()">Save Profile</button>
+</div>
+
+<script>
+  function saveProfile() {
+    const name = document.getElementById('name').value;
+    const age = document.getElementById('age').value;
+    const bio = document.getElementById('bio').value;
+
+    if (!name || !age || !bio) {
+      alert('Please fill in all fields');
+      return;
+    }
+
+    alert('Profile saved successfully!');
+    // Here you could add code to store profile in localStorage or backend
+  }
+</script>
+
+</body>
+</html>
